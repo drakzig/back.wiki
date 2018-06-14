@@ -1,0 +1,1 @@
+get 	"Ciudad" 	type=list(int,varchar(50))  valid=notNull
